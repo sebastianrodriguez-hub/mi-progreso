@@ -1,0 +1,21 @@
+MI PROGRESO, versión independiente
+
+EN LA COMPUTADORA
+1. Descomprimí la carpeta y dejala en un lugar fijo, por ejemplo Documentos.
+2. Abrí index.html con doble clic (Chrome o Edge). Funciona sin internet.
+   Usá siempre el mismo navegador y no muevas la carpeta: los datos quedan ahí.
+
+EN EL CELULAR
+Un celular solo instala la app si está en una dirección https.
+1. Subí todos estos archivos a un hosting con https, por ejemplo GitHub Pages.
+2. Abrí esa dirección en el celular.
+   Android (Chrome): menú de tres puntos, "Instalar app" o "Agregar a pantalla principal".
+   iPhone (Safari): Compartir, "Agregar a inicio".
+3. Desde ahí abre con su icono y funciona sin internet.
+La dirección publica solo la app vacía. Tus datos no se suben.
+
+IMPORTANTE
+- Cada equipo guarda lo suyo, no se sincronizan entre sí.
+- Si borrás los datos del navegador, se borran tus registros.
+- Guardá una copia cada semana: Avance, "Guardar copia".
+- Para pasar datos a otro equipo: "Guardar copia" en uno y "Restaurar copia" en el otro.
